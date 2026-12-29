@@ -4,7 +4,7 @@ description: After a relatively long time playing rally sim I want to give out m
 pub_date: '2026-07-24'
 ---
 
-![Barry Meades's Ford Escort Mk.2](./_assets/escortmk2.webp)
+![Barry Meades's Ford Escort Mk.2](/images/escortmk2.webp)
 
 I decided to spend some of my free time writing. I've never really had the habit
 of writing before, but I thought it would be a good way to organize my thoughts

@@ -84,7 +84,8 @@ th { background: var(--panel); }
 
 /* Images */
 img, video { max-width: 100%; height: auto; }
-main img { border: 1px solid var(--line); }
+p { width: 100%; }
+main img, p img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
 figure { margin-inline: 0; }
 figcaption { font-size: .85rem; color: var(--muted); }
 
@@ -97,3 +98,19 @@ li:has(> input[type="checkbox"]) { list-style: none; margin-left: -1.4em; }
 .footnote-definition p { margin: 0; }
 .footnote-definition-label { flex: none; min-width: 1.2em; font-size: 1em; line-height: inherit; }
 .footnote-definition:target { background: var(--hover); }
+
+/* Phones */
+@media (max-width: 40rem) {
+  html { font-size: 106.25%; }
+  body { max-width: none; padding: 1rem; line-height: 1.6; overflow-wrap: break-word; }
+  main { padding-block: 1.5rem; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.3rem; }
+  h3 { font-size: 1.15rem; }
+  h1, h2, h3, h4 { margin-bottom: .5em; }
+  h2, h3, h4 { margin-top: 1.6em; }
+  ul, ol { padding-left: 1.2em; }
+  blockquote { padding: .6em .9em; }
+  pre { padding: .75rem; font-size: .8rem; }
+  nav a { padding-block: .6rem; }
+}

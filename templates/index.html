@@ -5,18 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>cabronfibaro personal site</title>
     <link rel="stylesheet" href="/css/style.css">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
-<header>
-    <p><a href="index.html">~/cabronfibaro</a></p>
-    <nav>
-        <a href="index.html">Home</a>
-    </nav>
-</header>
-
+{% include "partials/nav.html" %}
 <main>
     <h1>{{ heading }}</h1>
     <p>{{ description }}</p>
+
+	<div>
+		{{ content | safe }}
+	</div>
 
     <h2>Posts</h2>
     <ul>
@@ -29,9 +28,5 @@
         {% endfor %}
     </ul>
 </main>
-
-<footer>
-    <p>Written in Markdown. Styled with one CSS file.</p>
-</footer>
 </body>
 </html>
