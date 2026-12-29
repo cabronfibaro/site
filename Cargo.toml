@@ -1,0 +1,14 @@
+[package]
+name = "blog"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+dircpy = "0.3.21"
+gray_matter = "0.3.2"
+notify = "9.0.1"
+pulldown-cmark = { version = "0.13.6", default-features = false, features = ["html"] }
+serde = { version = "1.0.230", features = ["derive"] }
+tera = { version = "2", features = ["glob_fs"] }
+walkdir = "3"
